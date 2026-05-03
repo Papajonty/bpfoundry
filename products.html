@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Products — B.P. Engineers | Moulding Boxes, Ladles, Conveyors</title>
+<meta name="description" content="B.P. Engineers manufactures moulding boxes, pouring ladles, conveyor systems, sand rollers, and complete foundry equipment. Custom sizes available."/>
+<link rel="stylesheet" href="shared.css"/>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PELCQTYKBD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PELCQTYKBD');</script>
+<style>
+.cat-tabs{display:flex;gap:0;margin-bottom:28px;border-bottom:1px solid #e0e5ec;overflow-x:auto;}
+.cat-tab{padding:12px 28px;font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;transition:all 0.2s;white-space:nowrap;}
+.cat-tab.active{color:var(--orange);border-bottom-color:var(--orange);}
+.cat-tab:hover:not(.active){color:var(--navy);}
+.cat-panel{display:none;}
+.cat-panel.active{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:#e0e5ec;}
+.prod-card{background:var(--white);padding:36px 28px;position:relative;overflow:hidden;transition:background 0.25s;}
+.prod-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--orange);transition:height 0.25s;}
+.prod-card:hover{background:var(--navy);}
+.prod-card:hover::before{height:100%;}
+.prod-card:hover .prod-title,.prod-card:hover .prod-specs li{color:#fff;}
+.prod-card:hover .prod-desc{color:var(--steel);}
+.prod-card:hover .prod-num{color:rgba(255,255,255,0.05);}
+.prod-card:hover .prod-tag{background:rgba(240,125,26,0.15);color:var(--orange3);}
+.prod-card:hover .spec-label{color:var(--steel);}
+.prod-num{font-family:'Oswald',sans-serif;font-weight:700;font-size:60px;color:#f0f2f5;position:absolute;top:8px;right:14px;line-height:1;transition:color 0.25s;}
+.prod-icon{width:44px;height:44px;background:var(--orange);margin-bottom:20px;display:flex;align-items:center;justify-content:center;}
+.prod-icon svg{width:20px;height:20px;fill:#fff;}
+.prod-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:21px;color:var(--navy);text-transform:uppercase;margin-bottom:10px;transition:color 0.25s;line-height:1.2;}
+.prod-desc{font-size:13px;color:var(--muted);line-height:1.7;transition:color 0.25s;margin-bottom:16px;}
+.prod-specs{list-style:none;margin-bottom:16px;}
+.prod-specs li{font-size:12px;color:var(--text);padding:4px 0;border-bottom:1px solid rgba(0,0,0,0.05);display:flex;gap:8px;transition:color 0.25s;}
+.spec-label{color:var(--muted);min-width:80px;font-weight:500;transition:color 0.25s;}
+.prod-tag{display:inline-block;background:var(--light);color:var(--muted);font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;transition:all 0.25s;}
+.prod-cta{margin-top:16px;}
+.prod-cta a{font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;color:var(--orange);letter-spacing:1px;text-transform:uppercase;transition:color 0.2s;}
+.prod-card:hover .prod-cta a{color:var(--orange3);}
+</style>
+</head>
+<body data-page="products">
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="page-eyebrow"><div class="page-eyebrow-line"></div><div class="page-eyebrow-text">Complete Foundry Equipment Range</div></div>
+    <h1>Our <span>Products</span></h1>
+    <p>Precision-engineered foundry equipment for sand casting operations — moulding boxes, pouring ladles, sand handling systems, and fabrication services. Custom sizes and OEM manufacturing available.</p>
+  </div>
+</div>
+
+<section class="sec" id="products">
+  <div class="cat-tabs">
+    <div class="cat-tab active" onclick="showTab('casting')">Casting Equipment</div>
+    <div class="cat-tab" onclick="showTab('sand')">Sand Handling</div>
+    <div class="cat-tab" onclick="showTab('fab')">Fabrication Services</div>
+  </div>
+
+  <!-- CASTING -->
+  <div class="cat-panel active" id="tab-casting">
+    <div class="prod-card">
+      <div class="prod-num">01</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v3H3zm0 5h18v3H3zm0 5h18v3H3zm0 5h18v3H3z"/></svg></div>
+      <div class="prod-title">Moulding Boxes</div>
+      <div class="prod-desc">Heavy-duty MS moulding boxes (flasks) for green sand and no-bake casting. Precision-machined locating pins and bushings for accurate cope-and-drag alignment.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>Mild Steel (MS)</li>
+        <li><span class="spec-label">Sizes</span>Standard &amp; Custom</li>
+        <li><span class="spec-label">Type</span>Cope, Drag, Cheek</li>
+        <li><span class="spec-label">Finish</span>Shot blasted / painted</li>
+      </ul>
+      <div class="prod-tag">Custom Sizes Available</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">02</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 7 3 12s4 9 9 9 9-4 9-9-4-9-9-9zm0 16c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7zm1-11h-2v5l4.25 2.52.75-1.23-3-1.79V8z"/></svg></div>
+      <div class="prod-title">Pouring Ladles</div>
+      <div class="prod-desc">Hand shank and crane-handled ladles for molten metal transfer. Fabricated MS body with refractory lining options. Available in multiple capacities.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS with refractory lining</li>
+        <li><span class="spec-label">Types</span>Hand shank / Crane handled</li>
+        <li><span class="spec-label">Capacity</span>5kg to 500kg+</li>
+        <li><span class="spec-label">Lining</span>Refractory optional</li>
+      </ul>
+      <div class="prod-tag">Multiple Capacities</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">03</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg></div>
+      <div class="prod-title">Flask &amp; Frame Equipment</div>
+      <div class="prod-desc">Complete flask assemblies including cope, drag, and cheek sections with alignment hardware, guide bushings, and clamping systems.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS fabricated</li>
+        <li><span class="spec-label">Hardware</span>Pins, bushings, clamps</li>
+        <li><span class="spec-label">Assembly</span>Complete or parts</li>
+      </ul>
+      <div class="prod-tag">Complete Assemblies</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">04</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg></div>
+      <div class="prod-title">Casting Accessories</div>
+      <div class="prod-desc">Complete range of foundry floor tools — chaplets, chills, rammers, vent rods, strike-off bars, core boxes, and more.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS / GI</li>
+        <li><span class="spec-label">Range</span>Full foundry toolkit</li>
+      </ul>
+      <div class="prod-tag">Full Range Available</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+  </div>
+
+  <!-- SAND HANDLING -->
+  <div class="cat-panel" id="tab-sand">
+    <div class="prod-card">
+      <div class="prod-num">01</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm2 5h12v2H6zm3 5h6v2H9z"/></svg></div>
+      <div class="prod-title">Conveyor Belt Systems</div>
+      <div class="prod-desc">Flat belt and troughed conveyor systems for sand transport on the foundry floor. MS structural frames with adjustable speed drives.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Frame</span>MS structural</li>
+        <li><span class="spec-label">Belt</span>Rubber / PVC</li>
+        <li><span class="spec-label">Width</span>300mm to 1200mm+</li>
+        <li><span class="spec-label">Length</span>Custom</li>
+      </ul>
+      <div class="prod-tag">Custom Length &amp; Width</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">02</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16zm0-12.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z"/></svg></div>
+      <div class="prod-title">Conveyor Rollers</div>
+      <div class="prod-desc">Idler, drive, and return rollers manufactured from MS and GI tubing. Precision-machined bearing housings for smooth low-maintenance operation.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS &amp; GI tubing</li>
+        <li><span class="spec-label">Bearings</span>Precision machined housings</li>
+        <li><span class="spec-label">Grade</span>Standard &amp; heavy duty</li>
+        <li><span class="spec-label">Diameter</span>63mm to 219mm</li>
+      </ul>
+      <div class="prod-tag">MS &amp; GI · Heavy Duty</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">03</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M18 2H6L2 8l10 14L22 8l-4-6zm-8 7H5.5l2.5-5h4L9 9zm6 0l-3-5h4l2.5 5H15zm-5 7.5L6.5 11h11L10 16.5z"/></svg></div>
+      <div class="prod-title">Sand Hoppers &amp; Bins</div>
+      <div class="prod-desc">Fabricated MS sand storage hoppers, feed bins, and discharge chutes for continuous sand reclamation and handling systems.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS fabricated</li>
+        <li><span class="spec-label">Capacity</span>Custom</li>
+        <li><span class="spec-label">Discharge</span>Custom angles</li>
+      </ul>
+      <div class="prod-tag">Custom Fabricated</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">04</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg></div>
+      <div class="prod-title">Sand Plant Structures</div>
+      <div class="prod-desc">Supporting MS frameworks, elevated platforms, walkways and enclosures for sand mixing and reclamation plants.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS structural sections</li>
+        <li><span class="spec-label">Finish</span>Painted / galvanized</li>
+        <li><span class="spec-label">Supply</span>Site-ready assembly</li>
+      </ul>
+      <div class="prod-tag">Structural Fabrication</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+  </div>
+
+  <!-- FABRICATION -->
+  <div class="cat-panel" id="tab-fab">
+    <div class="prod-card">
+      <div class="prod-num">01</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.18L20 8.5v7L12 19.82 4 15.5v-7L12 4.18z"/></svg></div>
+      <div class="prod-title">CNC Machining</div>
+      <div class="prod-desc">Precision CNC turning and VMC milling for foundry tooling, jigs, fixtures and component parts. Consistent quality across batch runs.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Equipment</span>CNC turning + VMC</li>
+        <li><span class="spec-label">Materials</span>MS, SS, Aluminium</li>
+        <li><span class="spec-label">Tolerance</span>As per drawing</li>
+      </ul>
+      <div class="prod-tag">High Precision</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">02</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg></div>
+      <div class="prod-title">Sheet Metal Fabrication</div>
+      <div class="prod-desc">Cutting, bending and forming of MS and GI sheet components for guards, enclosures, covers and panels to your drawings.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Material</span>MS &amp; GI sheet</li>
+        <li><span class="spec-label">Process</span>Cut, bend, form, weld</li>
+        <li><span class="spec-label">Finish</span>As required</li>
+      </ul>
+      <div class="prod-tag">MS &amp; GI</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-num">03</div>
+      <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20c10 0 12-11 12-11l-3 1z"/></svg></div>
+      <div class="prod-title">Welding &amp; Structural</div>
+      <div class="prod-desc">MIG, TIG, and arc welding for heavy structural assemblies, machine bases, frames, and bespoke fabrications.</div>
+      <ul class="prod-specs">
+        <li><span class="spec-label">Process</span>MIG, TIG, Arc</li>
+        <li><span class="spec-label">Material</span>MS, GI, SS</li>
+        <li><span class="spec-label">Capacity</span>Heavy fabrication</li>
+      </ul>
+      <div class="prod-tag">Heavy Fabrication</div>
+      <div class="prod-cta"><a href="quote.html">Request Quote →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div style="background:var(--orange);padding:60px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;">
+  <div>
+    <div style="font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(22px,3vw,36px);color:#fff;text-transform:uppercase;">Need Custom Sizes or OEM Manufacturing?</div>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;margin-top:6px;">We manufacture to your drawings — any size, any quantity.</p>
+  </div>
+  <a href="quote.html" style="background:#fff;color:var(--orange);padding:14px 34px;font-family:'Oswald',sans-serif;font-weight:700;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap;">Get a Quote →</a>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+<script>
+function showTab(id){
+  document.querySelectorAll('.cat-tab').forEach((t,i)=>{t.classList.toggle('active',['casting','sand','fab'][i]===id);});
+  document.querySelectorAll('.cat-panel').forEach(p=>{p.classList.toggle('active',p.id==='tab-'+id);});
+}
+</script>
+</body>
+</html>

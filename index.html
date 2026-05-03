@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>B.P. Engineers — Foundry Equipment Manufacturers Since 1990</title>
+<meta name="description" content="B.P. Engineers manufactures sand casting foundry equipment — moulding boxes, pouring ladles, conveyor systems and sand handling equipment. Mubarikpur, Punjab, India since 1990."/>
+<link rel="canonical" href="https://www.bpfoundry.in"/>
+<link rel="stylesheet" href="shared.css"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PELCQTYKBD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PELCQTYKBD');</script>
+<style>
+.hero{background:var(--navy);min-height:600px;display:flex;align-items:center;padding:72px 6%;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;pointer-events:none;}
+.hero-content{max-width:620px;z-index:2;position:relative;}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px;}
+.hero-line{width:32px;height:2px;background:var(--orange);}
+.hero-eyebrow-text{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--orange);}
+.hero h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(44px,6vw,76px);color:#fff;line-height:1.0;margin-bottom:10px;text-transform:uppercase;}
+.hero h1 .accent{color:var(--orange);}
+.tagline-line{font-family:'Oswald',sans-serif;font-weight:400;font-size:clamp(15px,2vw,21px);color:var(--steel);letter-spacing:4px;text-transform:uppercase;margin-bottom:28px;display:flex;align-items:center;gap:10px;}
+.tagline-dot{width:4px;height:4px;background:var(--orange);border-radius:50%;}
+.hero-desc{font-size:16px;color:var(--steel);line-height:1.8;margin-bottom:36px;max-width:500px;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.hero-stats{display:flex;gap:0;margin-top:52px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;gap:20px;}
+.stat{padding-right:36px;margin-right:36px;border-right:1px solid rgba(255,255,255,0.1);}
+.stat:last-child{border-right:none;padding-right:0;margin-right:0;}
+.stat-num{font-family:'Oswald',sans-serif;font-weight:700;font-size:38px;color:var(--orange);line-height:1;}
+.stat-label{font-size:11px;color:var(--steel);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px;}
+/* Products preview */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:#e0e5ec;}
+.prod-card{background:var(--white);padding:32px 26px;position:relative;overflow:hidden;transition:background 0.25s;}
+.prod-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--orange);transition:height 0.25s;}
+.prod-card:hover{background:var(--navy);}
+.prod-card:hover::before{height:100%;}
+.prod-card:hover .prod-title{color:#fff;}
+.prod-card:hover .prod-desc{color:var(--steel);}
+.prod-card:hover .prod-num{color:rgba(255,255,255,0.05);}
+.prod-num{font-family:'Oswald',sans-serif;font-weight:700;font-size:60px;color:#f0f2f5;position:absolute;top:8px;right:14px;line-height:1;transition:color 0.25s;}
+.prod-icon{width:42px;height:42px;background:var(--orange);margin-bottom:18px;display:flex;align-items:center;justify-content:center;}
+.prod-icon svg{width:20px;height:20px;fill:#fff;}
+.prod-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:19px;color:var(--navy);text-transform:uppercase;margin-bottom:10px;transition:color 0.25s;}
+.prod-desc{font-size:13px;color:var(--muted);line-height:1.7;transition:color 0.25s;}
+/* Why us */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;}
+.why-card{padding:28px 24px;border-top:3px solid var(--orange);background:var(--white);}
+.why-num{font-family:'Oswald',sans-serif;font-weight:700;font-size:42px;color:var(--orange);line-height:1;margin-bottom:10px;}
+.why-title{font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;color:var(--navy);text-transform:uppercase;margin-bottom:8px;}
+.why-desc{font-size:13px;color:var(--muted);line-height:1.65;}
+/* Industries */
+.ind-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:rgba(255,255,255,0.06);}
+.ind-card{background:var(--navy2);padding:28px 22px;transition:background 0.2s;position:relative;overflow:hidden;}
+.ind-card::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--orange);transition:width 0.3s;}
+.ind-card:hover{background:var(--navy3);}
+.ind-card:hover::after{width:100%;}
+.ind-icon{width:36px;height:36px;background:rgba(240,125,26,0.12);border:1px solid rgba(240,125,26,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:14px;}
+.ind-icon svg{width:18px;height:18px;fill:var(--orange);}
+.ind-name{font-family:'Oswald',sans-serif;font-weight:600;font-size:15px;color:#fff;text-transform:uppercase;margin-bottom:6px;}
+.ind-desc{font-size:12px;color:var(--steel);line-height:1.55;}
+/* CTA band */
+.cta-band{background:var(--orange);padding:60px 6%;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;}
+.cta-band h2{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(24px,3vw,38px);color:#fff;text-transform:uppercase;line-height:1.1;}
+.cta-band p{color:rgba(255,255,255,0.8);font-size:15px;margin-top:6px;}
+.btn-white{background:#fff;color:var(--orange);padding:14px 34px;font-family:'Oswald',sans-serif;font-weight:700;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;border:none;cursor:pointer;transition:all 0.2s;display:inline-block;white-space:nowrap;}
+.btn-white:hover{background:var(--navy);color:#fff;}
+@media(max-width:768px){
+  .stat{border-right:none;padding-right:0;margin-right:0;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+</style>
+</head>
+<body data-page="index">
+<div id="nav-placeholder"></div>
+<div id="ticker-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="hero-bg" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></pattern></defs>
+    <rect width="1400" height="600" fill="url(#grid)"/>
+    <line x1="650" y1="0" x2="650" y2="600" stroke="rgba(240,125,26,0.15)" stroke-width="2"/>
+    <circle cx="900" cy="300" r="220" fill="none" stroke="rgba(240,125,26,0.06)" stroke-width="1"/>
+    <circle cx="900" cy="300" r="340" fill="none" stroke="rgba(240,125,26,0.04)" stroke-width="1"/>
+  </svg>
+  <div class="hero-content">
+    <div class="hero-eyebrow"><div class="hero-line"></div><div class="hero-eyebrow-text">Sand Casting Foundry Equipment · Punjab, India</div></div>
+    <h1>Foundry <span class="accent">Equipment</span><br>Built to Last</h1>
+    <div class="tagline-line"><span>Strength</span><div class="tagline-dot"></div><span>Precision</span><div class="tagline-dot"></div><span>Reliability</span></div>
+    <p class="hero-desc">Manufacturers of Moulding Boxes, Pouring Ladles, Sand Handling Conveyors &amp; Rollers for sand casting foundries across India — trusted since 1990.</p>
+    <div class="hero-btns">
+      <a href="quote.html" class="btn-primary">Get a Free Quote</a>
+      <a href="products.html" class="btn-ghost-light">View Products</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">35+</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat"><div class="stat-num">MS.Alloy steel</div><div class="stat-label">Materials</div></div>
+      <div class="stat"><div class="stat-num">PAN</div><div class="stat-label">India Supply</div></div>
+      <div class="stat"><div class="stat-num">OEM</div><div class="stat-label">Custom Manufacturing</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="sec" id="products">
+  <div class="sec-label"><div class="sec-label-line"></div><div class="sec-label-text">What We Make</div></div>
+  <div class="sec-title">Core Product Range</div>
+  <div class="sec-sub">Precision-engineered for the foundry floor — from moulding boxes to complete sand handling systems.</div>
+  <div class="prod-grid">
+    <div class="prod-card"><div class="prod-num">01</div><div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v3H3zm0 5h18v3H3zm0 5h18v3H3zm0 5h18v3H3z"/></svg></div><div class="prod-title">Moulding Boxes</div><div class="prod-desc">Heavy-duty MS flasks for green sand and no-bake casting. Standard and custom sizes with precision pins and bushings.</div></div>
+    <div class="prod-card"><div class="prod-num">02</div><div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 7 3 12s4 9 9 9 9-4 9-9-4-9-9-9zm0 16c-3.86 0-7-3.14-7-7s3.14-7 7-7 7 3.14 7 7-3.14 7-7 7zm1-11h-2v5l4.25 2.52.75-1.23-3-1.79V8z"/></svg></div><div class="prod-title">Pouring Ladles</div><div class="prod-desc">Hand shank and crane-handled ladles for molten metal transfer. MS body with refractory lining — multiple capacities.</div></div>
+    <div class="prod-card"><div class="prod-num">03</div><div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm2 5h12v2H6zm3 5h6v2H9z"/></svg></div><div class="prod-title">Conveyor Systems</div><div class="prod-desc">Flat belt and troughed conveyor systems for sand transport. Custom lengths and widths with MS structural frames.</div></div>
+    <div class="prod-card"><div class="prod-num">04</div><div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16zm0-12.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z"/></svg></div><div class="prod-title">Conveyor Rollers</div><div class="prod-desc">Idler, drive and return rollers in MS and GI. Precision-machined bearing housings for smooth operation.</div></div>
+  </div>
+  <div style="margin-top:32px;text-align:center;"><a href="products.html" class="btn-ghost">View All Products →</a></div>
+</section>
+
+<!-- WHY US -->
+<section class="sec sec-light">
+  <div class="sec-label"><div class="sec-label-line"></div><div class="sec-label-text">Our Strengths</div></div>
+  <div class="sec-title">Why Foundries Choose B.P. Engineers</div>
+  <div class="why-grid">
+    <div class="why-card"><div class="why-num">35+</div><div class="why-title">Years of Experience</div><div class="why-desc">Deep knowledge of what foundry equipment needs to withstand on the shop floor — built in from day one.</div></div>
+    <div class="why-card"><div class="why-num">OEM</div><div class="why-title">Custom Manufacturing</div><div class="why-desc">Any size moulding box, any ladle capacity, custom conveyor lengths — we manufacture to your drawings.</div></div>
+    <div class="why-card"><div class="why-num">Punjab</div><div class="why-title">Strategic Location</div><div class="why-desc">Based in Mubarikpur — well connected for fast supply to foundries across North India.</div></div>
+    <div class="why-card"><div class="why-num">MS·Alloy steel</div><div class="why-title">Right Materials</div><div class="why-desc">Mild steel and GI — proven materials for long-lasting foundry equipment in demanding environments.</div></div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="sec sec-dark">
+  <div class="sec-label"><div class="sec-label-line"></div><div class="sec-label-text">Who We Serve</div></div>
+  <div class="sec-title">Industries &amp; Applications</div>
+  <div class="sec-sub">Our foundry equipment serves manufacturers across India's major casting industries.</div>
+  <div class="ind-grid">
+    <div class="ind-card"><div class="ind-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div><div class="ind-name">Sand Casting Foundries</div><div class="ind-desc">Green sand, no-bake and shell moulding of all sizes</div></div>
+    <div class="ind-card"><div class="ind-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg></div><div class="ind-name">Automotive Components</div><div class="ind-desc">Foundries supplying cast parts to auto OEMs and Tier-1</div></div>
+    <div class="ind-card"><div class="ind-icon"><svg viewBox="0 0 24 24"><path d="M12 3L2 12h3v9h6v-5h2v5h6v-9h3L12 3z"/></svg></div><div class="ind-name">Agricultural Machinery</div><div class="ind-desc">Punjab agri-equipment manufacturers and casting suppliers</div></div>
+    <div class="ind-card"><div class="ind-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg></div><div class="ind-name">Industrial Machinery</div><div class="ind-desc">General engineering and heavy industrial casting</div></div>
+    <div class="ind-card"><div class="ind-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 17.93V18h-2v1.93A8.01 8.01 0 014.07 13H6v-2H4.07A8.01 8.01 0 0111 4.07V6h2V4.07A8.01 8.01 0 0119.93 11H18v2h1.93A8.01 8.01 0 0113 19.93z"/></svg></div><div class="ind-name">Pump &amp; Valve Foundries</div><div class="ind-desc">Precision casting for fluid handling components</div></div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div>
+    <h2>Ready to Discuss Your Requirements?</h2>
+    <p>Get a competitive quote within 24 hours — custom sizes welcome.</p>
+  </div>
+  <a href="quote.html" class="btn-white">Request a Free Quote</a>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="shared.js"></script>
+</body>
+</html>
